@@ -14,4 +14,4 @@ FemHack 2026, MCDE Intermediate, Batch 7
 
 ## Known problems
 uploading documents due to slow internet.
-visualization of Graphs
+-visualization of Graphs
